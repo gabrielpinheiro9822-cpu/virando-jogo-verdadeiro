@@ -1,0 +1,6 @@
+{
+  "name": "Football Manager Brasil",
+  "description": "Simulador completo de gerenciamento de futebol com criação de treinador, criação de clube, banco mundial 2026/27, táticas e carreira persistente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
